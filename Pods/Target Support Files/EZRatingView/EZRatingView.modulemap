@@ -1,0 +1,6 @@
+framework module EZRatingView {
+  umbrella header "EZRatingView-umbrella.h"
+
+  export *
+  module * { export * }
+}

@@ -1,0 +1,6 @@
+framework module Pods_HSJoysaleUITests {
+  umbrella header "Pods-HSJoysaleUITests-umbrella.h"
+
+  export *
+  module * { export * }
+}

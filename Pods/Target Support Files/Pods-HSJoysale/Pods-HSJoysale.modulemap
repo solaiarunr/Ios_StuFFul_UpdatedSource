@@ -1,0 +1,6 @@
+framework module Pods_HSJoysale {
+  umbrella header "Pods-HSJoysale-umbrella.h"
+
+  export *
+  module * { export * }
+}
